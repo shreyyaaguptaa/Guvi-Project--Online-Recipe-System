@@ -1,0 +1,71 @@
+
+# Online Recipe Sharing System
+
+## Project Overview
+The Online Recipe Sharing System is a Java-based application that allows users to share, discover, rate, and save recipes. Administrators can manage users and approve or reject submitted recipes.
+
+## Technologies Used
+- Java
+- Java Swing (GUI)
+- MySQL
+- JDBC (Java Database Connectivity)
+
+## Main Features
+
+### User Features
+- User registration and login
+- Submit new recipes
+- View approved recipes
+- Search recipes by title or category
+- Update and delete personal recipes
+- Rate recipes
+- Add comments to recipes
+- Save recipes to favorites
+
+### Admin Features
+- View pending recipe submissions
+- Approve or reject recipes
+- View registered users
+- Activate or deactivate user accounts
+
+## Database Design
+
+The project uses a MySQL database named `online_recipe_db`.
+
+Main tables:
+- users
+- recipes
+- ratings
+- comments
+- favorites
+
+The database creation script is available in `schema.sql`.
+
+## Project Structure
+
+- `schema.sql` – Database table creation script
+- `DBConnection.java` – MySQL database connection
+- `UserDAO.java` – User registration and login operations
+- `RecipeDAO.java` – Recipe management operations
+- `ReviewDAO.java` – Ratings and comments
+- `FavoriteDAO.java` – Favorite recipe management
+- `AdminDAO.java` – Admin operations
+
+## Setup Instructions
+
+1. Install Java JDK.
+2. Install MySQL Server and MySQL Workbench.
+3. Create the database and tables by running `schema.sql` in MySQL.
+4. Add the MySQL Connector/J library to the Java project.
+5. Update the database username and password in `DBConnection.java`.
+6. Compile and run the Java application after connecting the GUI and DAO classes.
+
+## Future Enhancements
+- Improve password security using password hashing.
+- Add recipe images.
+- Improve the graphical user interface.
+- Add personalized recipe recommendations.
+- Add more search and filtering options.
+
+## Project Status
+The repository contains database scripts and DAO components. Integration with the complete Java Swing interface and testing are still required.
